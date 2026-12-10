@@ -1,6 +1,6 @@
-# Coral Cove Aquarium: picture files
+# Aquarium 2.0: picture files
 
-The large pictures of the Coral Cove Aquarium screensaver for Roku: sprite sheets of the
+The large pictures of the Aquarium 2.0 screensaver for Roku (https://papptronix.github.io/coralcove-art/): sprite sheets of the
 fish and the reef backdrop. The screensaver carries small versions inside its package and
 fetches these while it runs.
 
