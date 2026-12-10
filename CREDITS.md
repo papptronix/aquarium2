@@ -1,12 +1,14 @@
 # Photo credits
 
-Every fish and the backdrop were made from the photos below. All are in the public domain or
+Every fish and every backdrop were made from the photos below. All are in the public domain or
 under CC0, checked against Wikimedia Commons when they were downloaded, so they may be used in
 a commercial app without a credit. They are credited here anyway, with thanks.
 
 | Used for | Photo | Author | License |
 |---|---|---|---|
-| Backdrop | [Rose Atoll coral (53588348878).jpg](https://commons.wikimedia.org/wiki/File:Rose_Atoll_coral_%2853588348878%29.jpg) | USFWS Pacific | Public domain |
+| Backdrop: Coral Cove | [Rose Atoll coral (53588348878).jpg](https://commons.wikimedia.org/wiki/File:Rose_Atoll_coral_%2853588348878%29.jpg) | USFWS Pacific | Public domain |
+| Backdrop: Purple Garden | [Rose Atoll coral (53588349303).jpg](https://commons.wikimedia.org/wiki/File:Rose_Atoll_coral_%2853588349303%29.jpg) | USFWS Pacific | Public domain |
+| Backdrop: Blue Deep | [Coral reef. Photo credit- Susan White-USFWS (12197898755).jpg](https://commons.wikimedia.org/wiki/File:Coral_reef._Photo_credit-_Susan_White-USFWS_%2812197898755%29.jpg) | USFWS - Pacific Region | Public domain |
 | Blue tang | [Coral reef fish pacific blue tan paracanthurus hepatus.jpg](https://commons.wikimedia.org/wiki/File:Coral_reef_fish_pacific_blue_tan_paracanthurus_hepatus.jpg) | Jim Maragos, U.S. Fish and Wildlife Service | Public domain |
 | Bluecheek butterflyfish | [2 Bluecheek butterflyfishes (px-380037).jpg](https://commons.wikimedia.org/wiki/File:2_Bluecheek_butterflyfishes_%28px-380037%29.jpg) | joakant | CC0 |
 | Bullethead parrotfish | [Chlorurus sordidus, Marsa Shagra, Marsa Alam, Red Sea Governorate, Egypt imported from iNaturalist photo 348227348.jpg](https://commons.wikimedia.org/wiki/File:Chlorurus_sordidus,_Marsa_Shagra,_Marsa_Alam,_Red_Sea_Governorate,_Egypt_imported_from_iNaturalist_photo_348227348.jpg) | no rights reserved | CC0 |
