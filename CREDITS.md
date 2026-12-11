@@ -1,7 +1,8 @@
 # Photo credits
 
-Every fish was made from one of the photos below. (The reefs are not photos: this project's own
-code grows and renders them. A scene made from a photo is listed here too.) All are in the public domain or
+Every fish but one was made from one of the photos below. (The Midnight goldstripe is this project's own
+invention, painted and modelled by its code, as are the ray, the crab and the snail. The reefs are not
+photos either: the code grows and renders them. A scene made from a photo is listed here too.) All are in the public domain or
 under CC0, checked against Wikimedia Commons when they were downloaded, so they may be used in
 a commercial app without a credit. They are credited here anyway, with thanks.
 
