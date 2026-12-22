@@ -8,7 +8,7 @@ a commercial app without a credit. They are credited here anyway, with thanks.
 
 | Used for | Photo | Author | License |
 |---|---|---|---|
-| Blue tang | [Coral reef fish pacific blue tan paracanthurus hepatus.jpg](https://commons.wikimedia.org/wiki/File:Coral_reef_fish_pacific_blue_tan_paracanthurus_hepatus.jpg) | Jim Maragos, U.S. Fish and Wildlife Service | Public domain |
+| Blue tang | [Paletten-Doktorfisch ZooZürich.JPG](https://commons.wikimedia.org/wiki/File:Paletten-Doktorfisch_ZooZ%C3%BCrich.JPG) | Staycoolandbegood | Public domain |
 | Bluecheek butterflyfish | [2 Bluecheek butterflyfishes (px-380037).jpg](https://commons.wikimedia.org/wiki/File:2_Bluecheek_butterflyfishes_%28px-380037%29.jpg) | joakant | CC0 |
 | Bullethead parrotfish | [Chlorurus sordidus, Marsa Shagra, Marsa Alam, Red Sea Governorate, Egypt imported from iNaturalist photo 348227348.jpg](https://commons.wikimedia.org/wiki/File:Chlorurus_sordidus,_Marsa_Shagra,_Marsa_Alam,_Red_Sea_Governorate,_Egypt_imported_from_iNaturalist_photo_348227348.jpg) | no rights reserved | CC0 |
 | Clown triggerfish | [Nyíregyháza Zoo, Aquarium, Balistoides conspicillum.jpg](https://commons.wikimedia.org/wiki/File:Ny%C3%ADregyh%C3%A1za_Zoo,_Aquarium,_Balistoides_conspicillum.jpg) | Szilas | Public domain |
