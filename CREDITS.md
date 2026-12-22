@@ -19,9 +19,12 @@ a commercial app without a credit. They are credited here anyway, with thanks.
 | Firefish | [Nemateleotris magnifica Prague 2011 1.jpg](https://commons.wikimedia.org/wiki/File:Nemateleotris_magnifica_Prague_2011_1.jpg) | Karelj | CC0 |
 | Flame angelfish | [Corl0127 (27839344262).jpg](https://commons.wikimedia.org/wiki/File:Corl0127_%2827839344262%29.jpg) | NOAA Photo Library | Public domain |
 | Green chromis | [Green.chromis.arp.jpg](https://commons.wikimedia.org/wiki/File:Green.chromis.arp.jpg) | Adrian Pingstone | Public domain |
+| Leafy seadragon | [Sea horse.jpg](https://commons.wikimedia.org/wiki/File:Sea_horse.jpg) | Unknown authorUnknown author | Public domain |
 | Lyretail anthias | [Juwelen-Fahnenbarsch Pseudanthias squamipinnis 0511173 Weibc.jpg](https://commons.wikimedia.org/wiki/File:Juwelen-Fahnenbarsch_Pseudanthias_squamipinnis_0511173_Weibc.jpg) | de:Benutzer:BS Thurner Hof | Public domain |
 | Mandarinfish | [Synchiropus splendidus 1prg.jpg](https://commons.wikimedia.org/wiki/File:Synchiropus_splendidus_1prg.jpg) | Karelj | Public domain |
 | Moorish idol | [Zanclus cornutus 392894186.jpg](https://commons.wikimedia.org/wiki/File:Zanclus_cornutus_392894186.jpg) | sunny tyson | CC0 |
+| Opah | [Lampris guttatus NOAA2.jpg](https://commons.wikimedia.org/wiki/File:Lampris_guttatus_NOAA2.jpg) | Ralph Pace (NOAA Fisheries) | Public domain |
+| Peppermint angelfish | [Peppermint Angelfish (Paracentropyge boylei), Waikiki Acquarium.JPG](https://commons.wikimedia.org/wiki/File:Peppermint_Angelfish_%28Paracentropyge_boylei%29,_Waikiki_Acquarium.JPG) | Wmpearl | CC0 |
 | Powder blue tang | [Acanthurus leucosternon 308503736.jpg](https://commons.wikimedia.org/wiki/File:Acanthurus_leucosternon_308503736.jpg) | fishhead | CC0 |
 | Queen angelfish | [Holacanthus ciliaris NOAA.jpg](https://commons.wikimedia.org/wiki/File:Holacanthus_ciliaris_NOAA.jpg) | Dr. Dwayne Meadows, NOAA | Public domain |
 | Red coris wrasse | [Coris gaimard juvenil, Hawái.jpg](https://commons.wikimedia.org/wiki/File:Coris_gaimard_juvenil,_Haw%C3%A1i.jpg) | Kevin Lino NOAA/NMFS/PIFSC/ESD | Public domain |
